@@ -15,7 +15,7 @@ The analysis is based on four publicly available single-cell transcriptomic data
 
 - **`03_Annotation.R`** — Cell-type identification and annotation of the integrated dataset.
 
-- **`04_Analysis/`** — Downstream statistical and functional analyses, including:
+- **`04_Analysis`** — Downstream statistical and functional analyses, including:
   - T-cell subpopulation analysis
   - Pseudobulk differential gene expression analysis
   - Overlap analysis of differentially expressed genes
