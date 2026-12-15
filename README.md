@@ -1,2 +1,2 @@
-# masters-thesis-scrna-seq
+# masters thesis code
 Master's thesis in Data Science investigating immune checkpoint inhibitor-induced colitis through single-cell RNA sequencing, multi-dataset integration, differential gene expression and functional enrichment analysis in R.
